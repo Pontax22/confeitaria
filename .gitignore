@@ -1,0 +1,15 @@
+# Database files
+database.sqlite
+database*.sqlite
+
+# Log files
+*.log
+api_log.txt
+
+# Uploads
+uploads/*
+!uploads/.gitkeep
+
+# System files
+.DS_Store
+Thumbs.db
